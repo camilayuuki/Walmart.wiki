@@ -155,3 +155,287 @@ Efetuar um clique no BTO Cadastrar	Sistema deve abrir a tela Escolha um Endereç
 Sistema deve  abrir a tela Adicionar novo endereço de entrega e campos para preenchimento de cadastro de endereço: Nome do Destinatário / CEP (Nãosei meu CEP) / Endereço / Número/ Complemento/ Bairro/ Cidade/ Combobox Estado/ ComboboxTipo de Endereço/ Ponto de referência/ BTO Entregar nesse endereço / Link Cancelar e BTO Fechar
 Preencher os campos do cadastro inserindo um CEP Inválido	Sistema deve manter os dados inseridos nos campos do cadastro e deve mostrar automáticamente a mensagem CEP inválido
 
+Códigos automatização CEP Válido - Selenium:
+<tr>
+	<td>open</td>
+	<td>/</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=suggestion-search</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=suggestion-search</td>
+	<td>tv</td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=button.search-icon</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=a[title=&quot;TV LED 55” LG 55LB5600 Full HD Time Machine Ready Prata&quot;] &gt; img.loading</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>xpath=(//button[@type='button'])[2]</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=navegaCarrinho</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=span.cart-icon</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>//button[@type='button']</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=i.icon-plus-sign</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtReceiverName</td>
+	<td>CEP válido</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtPostalCode1</td>
+	<td>03414</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtPostalCode2</td>
+	<td>010</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtNumber</td>
+	<td>223</td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>xpath=(//button[@type='button'])[8]</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>link=Comercial</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=div.modal-footer &gt; #btn-set-delivery</td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+
+
+
+Códigos automatização CEP inválido - Selenium:
+<tr>
+	<td>open</td>
+	<td>/</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=suggestion-search</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=suggestion-search</td>
+	<td>tv</td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=button.search-icon</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=a[title=&quot;TV LED 3D 55” LG 55LB6200 Full HD&quot;] &gt; img.loading</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>xpath=(//button[@type='button'])[2]</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=navegaCarrinho</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>link=Comprar</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>//button[@type='button']</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=div.panel-body</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtReceiverName</td>
+	<td>testes cep inválido</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtPostalCode1</td>
+	<td>00000</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtPostalCode2</td>
+	<td>000</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtStreet</td>
+	<td>cep invalido0</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtNumber</td>
+	<td>1234</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtNeighborhood</td>
+	<td>cep inválido0</td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=div.modal-footer &gt; #btn-set-delivery</td>
+	<td></td>
+</tr>
+ 
+
+Códigos automatização CEP em branco - Selenium:
+
+<tr>
+	<td>open</td>
+	<td>/</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=suggestion-search</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=suggestion-search</td>
+	<td>tv</td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=button.search-icon</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=a[title=&quot;TV LED 3D 55” LG 55LB6200 Full HD&quot;] &gt; img.loading</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>xpath=(//button[@type='button'])[2]</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>id=navegaCarrinho</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>css=span.cart-icon</td>
+	<td></td>
+</tr>
+<tr>
+	<td>clickAndWait</td>
+	<td>//button[@type='button']</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=i.icon-plus-sign</td>
+	<td></td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtReceiverName</td>
+	<td>testes cep em branco</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtStreet</td>
+	<td>cep em branco</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtNumber</td>
+	<td>1234</td>
+</tr>
+<tr>
+	<td>type</td>
+	<td>id=txtNeighborhood</td>
+	<td>cep em branco</td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>xpath=(//button[@type='button'])[8]</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>link=Comercial</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>//div[@id='maintainAddress']/div/div/div[2]/div/div[8]/div</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>//div[@id='maintainAddress']/div/div/div[2]/div/div[8]/div</td>
+	<td></td>
+</tr>
+<tr>
+	<td>click</td>
+	<td>css=div.modal-footer &gt; #btn-set-delivery</td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
